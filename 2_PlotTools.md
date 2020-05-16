@@ -28,7 +28,7 @@ See also [Appendix](Appendix) for definition of dispersion formula.
 ![TransmittancePlot](image/TransmittancePlot.png)
 This subwindow plots internal transmittance against wavelength.
 The transmittance depending thickness is calculated:  
-<img src="https://latex.codecogs.com/png.latex?T&space;=&space;T_0\frac{d}{d_0}" title="T = T_0\frac{d}{d_0}" />
+<img src="https://latex.codecogs.com/gif.latex?T=T_0^{\frac{d}{d_0}}" title="T=T_0^{\frac{d}{d_0}}" />
 
 where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  Transmittance is computed using spline interpolation.
 
