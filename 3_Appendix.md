@@ -19,9 +19,6 @@ IT <lambda> <transmission> <thickness>
 ## Dispersion Formula
 In the first line beginning with "NM", dispersion formula employed for the glass is expressed using the respective integer.  The coefficients of the given formula are provided in the line beginning with "CD".
 
-
-In this table, $n$ is refractive index and $\lambda$ is wavelength.
-
 ![DispersionFormula](image/DispersionFormula.png)
 
 ## References
