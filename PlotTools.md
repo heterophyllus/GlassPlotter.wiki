@@ -16,7 +16,7 @@ On each glassmap, zooming or dragging the graph can be controled with mouse.
    <img src="https://latex.codecogs.com/png.latex?y=C_{0}&plus;C_{1}x&plus;C_{2}x^2&plus;C_{3}x^3" />
 
 3. Neighbors  
-   When text label is selected, the names of neighboring glasses is listed up.
+   When text label is selected, the names of neighboring glasses are listed up.
    With the glass name in the list selected, pushing the button shows its datasheet dialog.
 
 ## Dispersion Plot
@@ -32,7 +32,6 @@ The transmittance depending thickness is calculated:
 
 where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  Transmittance is computed using spline interpolation.
 
-## Datasheet
-![Datasheet](image/Datasheet.png)
+## Datasheet  
 This function shows the datasheet of the individual glass.
 
