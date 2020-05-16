@@ -1,5 +1,5 @@
 
-# Getting Started
+# Starting the Application
 
 ## Getting AGF files
 This application utilizes Zemax AGF files to extract glass data.  You have to collect AGF files of the desired manufacturer.  AGF file can be downlowded from the respective manufacturer's website.  For example, [Shott](https://www.us.schott.com/advanced_optics/english/download/index.html), [OHARA](https://www.ohara-inc.co.jp/product/catalog/), [HOYA](http://www.hoya-opticalworld.com/japanese/datadownload/index.html).

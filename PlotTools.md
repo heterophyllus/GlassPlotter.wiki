@@ -1,14 +1,14 @@
-# Plot Tools
+# Viewing Plots
 
-By clicking the menu inside of Tools menu, each subwindow appears.
+By clicking the action inside of Tools menu, each subwindow will appear.
 
 ## Glassmap
-This application supports several kinds of glassmaps.
-Mouse scroll controls zooming the graph.
 
 ![GlassmapPgFVd](image/Glassmap_PgFVd.png)
 
-1. Glass Catalog control  
+This application supports several kinds of glassmaps.  
+On each glassmap, zooming or dragging the graph can be controled with mouse.  
+1. Glass Catalog
    To toggle the checkbox named "Plot" set/unset the scatter points visible.
    Similarly, the checkbox named "Label" switches the text labels expressing glass names.
 2. User Defined Curve  
@@ -16,7 +16,7 @@ Mouse scroll controls zooming the graph.
    <img src="https://latex.codecogs.com/png.latex?y=C_{0}&plus;C_{1}x&plus;C_{2}x^2&plus;C_{3}x^3" />
 
 3. Neighbors  
-   When text label is selected, neighboring glass name is listed up.
+   When text label is selected, the names of neighboring glasses is listed up.
    With the glass name in the list selected, pushing the button shows its datasheet dialog.
 
 ## Dispersion Plot
@@ -32,4 +32,7 @@ The transmittance depending thickness is calculated:
 
 where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  Transmittance is computed using spline interpolation.
 
+## Datasheet
+![Datasheet](image/Datasheet.png)
+This function shows the datasheet of the individual glass.
 
