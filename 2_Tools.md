@@ -1,6 +1,6 @@
-# Viewing Plots
+# Tools
 
-By clicking the action inside of Tools menu, each subwindow will appear.
+After AGF files were loaded, Clicking each action inside of 'Tools' menu creates a subwindow.
 
 ## Glassmap
 
@@ -21,18 +21,24 @@ On each glassmap, zooming or dragging the graph can be controled with mouse.
 
 ## Dispersion Plot
 ![DispersionPlot](image/DispersionPlot.png)
-This subwindow plots index against wavelength.Up to 5 graphs can be plotted.  
+
+This subwindow plots index against wavelength. Up to 5 graphs can be plotted.  
 See also [Appendix](Appendix) for definition of dispersion formula.
 
 ## Transmittance Plot
 ![TransmittancePlot](image/TransmittancePlot.png)
+
 This subwindow plots internal transmittance against wavelength.
 The transmittance depending thickness is calculated:  
 <img src="https://latex.codecogs.com/gif.latex?T=T_0^{\frac{d}{d_0}}" title="T=T_0^{\frac{d}{d_0}}" />
 
-where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  Since transmittance is computed using spline interpolation, the values outside the range contained in AGF seem suspicious.
+where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  
+
+Since transmittance is computed using spline interpolation, the values outside the range contained in AGF seem suspicious.
 
 
 ## Datasheet  
-This function shows the datasheet of the individual glass.
+This function shows the datasheet dialog of the individual glass.
 
+## Catalog View
+This function shows an individual glass catalog in table format.
