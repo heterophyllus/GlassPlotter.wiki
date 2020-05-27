@@ -23,7 +23,8 @@ User defined curve can be plotted using the following formula.  Note that the ho
    <img src="https://latex.codecogs.com/png.latex?y=C_{0}&plus;C_{1}x&plus;C_{2}x^2&plus;C_{3}x^3" />
 
 ### Fitting
-<img src= "https://github.com/heterophyllus/glassplotter/wiki/image/Fitting.png" width="0.5">
+
+<img src= "https://github.com/heterophyllus/glassplotter/wiki/image/Fitting.png" width="50%">
 
 Curve fitting tool is provided.
 Choose some glasses, and the coefficients will be calculated using polynomial estimation. Its mathematical details are explained [elsewhere](https://en.wikipedia.org/wiki/Polynomial_regression).
