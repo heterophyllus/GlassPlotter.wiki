@@ -2,10 +2,10 @@ Welcome to the GlassPlotter Wiki page.
 
 ## Table of Content
 
-- [Getting Started](1_GettingStarted.md)
+- [Getting Started](1_GettingStarted)
 - Tools
-  - [Glassmap](2_1_Glassmap.md)
-  - [Disperion Plot](2_2_DispersionPlot.md)
-  - [Transmittance Plot](2_3_TransmittancePlot.md)
-  - [Others](2_4_Others.md)
-- [Appendix](3_1_Appendix.md)
+  - [Glassmap](2_1_Glassmap)
+  - [Disperion Plot](2_2_DispersionPlot)
+  - [Transmittance Plot](2_3_TransmittancePlot)
+  - [Others](2_4_Others)
+- [Appendix](3_1_Appendix)
