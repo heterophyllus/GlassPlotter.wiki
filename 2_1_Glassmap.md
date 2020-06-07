@@ -29,7 +29,7 @@ User defined curve can be plotted using the following formula.  Note that the ho
 Curve fitting tool is provided.
 Choose some glasses, and the coefficients will be calculated using polynomial estimation. Its mathematical details are explained [elsewhere](https://en.wikipedia.org/wiki/Polynomial_regression).
 
-If sample glass count is not enough, calculated curve becomes weird.
+If sample glass count is not enough, the calculated curve becomes weird.
 
 ### Preset
-The coefficients can be saved to or loaded from preset.  The preset data are stored into .ini file in the directory like "(ApplicationDir)/INI/".
+The coefficients can be saved to or loaded from "preset".  The preset data will be stored into .ini file in the directory like "(ApplicationDir)/INI/".

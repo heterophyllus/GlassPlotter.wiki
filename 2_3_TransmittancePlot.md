@@ -13,3 +13,6 @@ where T0 and d0 are the reference transmittance and thickness given in the AGF f
 Since transmittance is computed using spline interpolation, the values outside the range originally contained in AGF are weird.
 
 
+## Reference
+- [Schott Technical Documents](https://www.us.schott.com/advanced_optics/english/knowledge-center/technical-articles-and-tools/tie.html)
+
