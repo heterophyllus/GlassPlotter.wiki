@@ -1,6 +1,6 @@
-# Appendix
+# Zemax AGF
 
-## Zemax AGF format
+## Format
 The AGF file mainly contains a series of glass data in the format:
 
 ```txt

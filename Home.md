@@ -8,4 +8,5 @@ Welcome to the GlassPlotter Wiki page.
   - [Disperion Plot](2_2_DispersionPlot)
   - [Transmittance Plot](2_3_TransmittancePlot)
   - [Others](2_4_Others)
-- [Appendix](3_1_Appendix)
+- Appendix
+  - [Zemax AGF](3_1_ZemaxAGF)
