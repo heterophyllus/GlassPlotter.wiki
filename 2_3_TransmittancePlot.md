@@ -10,8 +10,7 @@ The transmittance depending thickness is calculated:
 
 where T0 and d0 are the reference transmittance and thickness given in the AGF file respectively.  
 
-Since transmittance is computed using spline interpolation, the values outside the range originally contained in AGF are weird.
-
+The two points on every graph specify the valid wavelength range originally contained in AGF. Since transmittance is computed using spline interpolation, the values outside the range often become weird.
 
 ## Reference
 - [Schott Technical Documents](https://www.us.schott.com/advanced_optics/english/knowledge-center/technical-articles-and-tools/tie.html)
