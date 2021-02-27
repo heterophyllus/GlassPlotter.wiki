@@ -8,7 +8,8 @@ NM <glass name> <dispersion formula> <MIL> <Nd> <Vd> <Exclude Sub> <status> <mel
 GC <Individual Glass Comment>
 ED <TCE (-30 to 70)> <TCE (100 to 300)> <density> <dPgF> <Ignore Thermal Exp>
 CD <dispersion coefficients 1 - 10>
-TD <D0> <D1> <D2> <E0> <E1> <Ltk> <Temp> OD <rel cost> <CR> <FR> <SR> <AR> <PR>
+TD <D0> <D1> <D2> <E0> <E1> <Ltk> <Temp> 
+OD <rel cost> <CR> <FR> <SR> <AR> <PR>
 LD <min lambda> <max lambda>
 IT <lambda> <transmission> <thickness>
 IT <lambda> <transmission> <thickness>

@@ -11,12 +11,12 @@ Some files are included in [this folder](https://github.com/heterophyllus/glassp
 
 ## Running the Application
 Win/Mac executable binaries are available from the [Release page](https://github.com/heterophyllus/glassplotter/releases/latest).
-After unzipping the folder, just double click the "GlassPlotter.exe" file.
+After unzipping the folder, just run "GlassPlotter.exe".
 
 ## Loading Glass Catalogs
 What to do first is to load glass catalog files.
-Go to File->load AGF or load XML, and then select all files you need.
-We recommend that glass catalog files should be stored into the single folder so as to be selected all at once.
+Go to File->Load AGF or Load XML, and then select all files you need.
+We recommend that glass catalog files were stored into the single folder so as to be selected all at once.
 
-<img src="https://github.com/heterophyllus/glassplotter/wiki/image/AGFselect.png" width="50%" >
-
+After selecting AGF/XML files, the parse result dialog will appear.
+If glass data have invalid lines, such properties have NaN value.

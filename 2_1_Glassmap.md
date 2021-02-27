@@ -4,32 +4,26 @@
 
 
 ## Interfaces
+Clicking each action inside of 'Tools' menu creates a subwindow to show a glass map.
 
-Clicking each action inside of 'Tools' menu creates a subwindow.
-
-This application supports several kinds of glassmaps.  
-First of all, zooming or positioning the graph can be controled using the mouse on the glassmap.
-
-Basically, the points and text labels of the scatter chart are controled by checkboxes named "Plot/Label".
+In every glass map, mouse scrolling and dragging are available.
 
 When text label is selected, neighboring glasses are listed in "Neighbors" tab.
-With the glass name in the list selected, pushing the button shows its datasheet dialog.
+"Show datasheet" button will show datasheet of the selected glass in the list.
 
 ## User Defined Curve
 
 ### Formula
-User defined curve can be plotted using the following formula.  Note that the horizontal axis is reversed.  
+User defined curve can be plotted using the following formula.  Note that the horizontal axis in glassmap is reversed.  
 
    <img src="https://latex.codecogs.com/png.latex?y=C_{0}&plus;C_{1}x&plus;C_{2}x^2&plus;C_{3}x^3" />
 
 ### Fitting
+Curve fitting tool is sometimes helpful.
+Input (X, Y) coordinates (and comments if you need), and the polynomial coefficients will be calculated.
 
-<img src= "https://github.com/heterophyllus/glassplotter/wiki/image/Fitting.png" width="50%">
-
-Curve fitting tool is provided.
-Choose some glasses, and the coefficients will be calculated using polynomial estimation. Its mathematical details are explained [elsewhere](https://en.wikipedia.org/wiki/Polynomial_regression).
-
-If sample glass count is not enough, the calculated curve becomes weird.
+Coordinates can be also determined by selecting the glass in glassmap.
 
 ### Preset
-The coefficients can be saved to or loaded from "preset".  The preset data will be stored into .ini file in the directory like "(ApplicationDir)/INI/".
+The coefficients can be saved to or loaded from "preset".  The preset data will be stored into .ini file in the directory "(ApplicationDir)/INI/".
+
