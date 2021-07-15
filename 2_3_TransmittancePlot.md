@@ -8,7 +8,7 @@ The transmittance depending material thickness is calculated:
 
 where T0 and d0 are the reference transmittance and thickness given in the glass catalog file respectively.  
 
-Lambda min/max points are specified as circled tracers.  Since transmittance is computed using spline interpolation, the values outside the guaranteed range sometimes become weird.
+Lambda min/max are pointed with circled tracers.  Since transmittance is computed using spline interpolation, the values outside the guaranteed range sometimes become weird.
 
 ## Reference
 - [Schott Technical Documents](https://www.us.schott.com/advanced_optics/english/knowledge-center/technical-articles-and-tools/tie.html)
